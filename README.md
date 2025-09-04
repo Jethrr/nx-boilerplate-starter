@@ -1,4 +1,4 @@
-# PromptQuest Starter Kit
+# Full Stack Starter Kit
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="60" alt="Nx Logo">
@@ -21,7 +21,7 @@
 ## 🚀 Quick Start
 
 ### Prerequisites
-
+Check .nvrcm file for node version and use NVM
 - Node.js 18+ 
 - npm or yarn
 - Git
